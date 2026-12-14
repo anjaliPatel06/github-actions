@@ -1,15 +1,18 @@
-name : FirstWorkflow
-on : workflow_dispatch
+
+name: FirstWorkflow
+
+on:
+  workflow_dispatch:
+
 jobs:
   hello-jobs:
-    runs-on: windows-2025-vs2026
+    runs-on: windows-latest
     steps:
       - name: hello-step
-        run: welcome to the code step by step
+        run: echo "Welcome to the code step by step"
 
   bye-jobs:
-    runs-on: windows-2025-vs2026
+    runs-on: windows-latest
     steps:
       - name: bye-step
-        run: welcome to the code step by step
-        
+        run: echo "Goodbye! Workflow completed"
