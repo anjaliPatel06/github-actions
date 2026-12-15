@@ -1,0 +1,16 @@
+name : validate-workflow
+on : push
+jobs:
+  validate-job:
+    runs-on: windows-latest
+    steps:
+    -name : validate-steps
+     uses : actions/checkout@v3
+
+    -name : validate-html-file
+     run : test -f index.html
+
+    -name : validate-scripts-file
+      run : test -f scripts.js
+
+      
