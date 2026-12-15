@@ -4,13 +4,12 @@ jobs:
   validate-job:
     runs-on: windows-latest
     steps:
-    -name : validate-steps
-     uses : actions/checkout@v3
+    - name : validate-steps
+      uses: actions/checkout@v4
 
-    -name : validate-html-file
-     run : test -f index.html
+    - name : validate-html-file
+      run : test -f index.html
 
-    -name : validate-scripts-file
+    - name : validate-scripts-file
       run : test -f scripts.js
 
-      
